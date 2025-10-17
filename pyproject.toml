@@ -1,0 +1,46 @@
+[tool.poetry]
+name = "data-fundamentals-academy"
+version = "0.1.0"
+description = "A collection of exercises for the Data Fundamentals academy, covering various data engineering concepts."
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.8,<3.14"
+duckdb = "*"
+pandas = "*"
+numpy = "*"
+faker = "*"
+psycopg2-binary = "*"
+sqlalchemy = "*"
+yfinance = "*"
+matplotlib = "*"
+seaborn = "*"
+pyarrow = "*"
+fastparquet = "*"
+psutil = "*"
+pyiceberg = {version = "*", optional = true}
+boto3 = "*"
+pydantic = "*"
+pyyaml = "*"
+jsonschema = "*"
+requests = "*"
+awscli = "*"
+flask = "*"
+"great-expectations" = "*"
+schedule = "*"
+python-dateutil = "*"
+
+[tool.poetry.group.dev.dependencies]
+jupyterlab = "*"
+memory-profiler = "*"
+line-profiler = "*"
+pytest = "*"
+
+[tool.poetry.extras]
+iceberg = ["pyiceberg"]
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
